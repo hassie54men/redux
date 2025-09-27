@@ -1,4 +1,4 @@
-import {type UserAction, UserActionTypes, type UserState} from "../../types/todo.ts";
+import {type UserAction, UserActionTypes, type UserState} from "../../types/user.ts";
 
 const initialState : UserState = {
   users: [],

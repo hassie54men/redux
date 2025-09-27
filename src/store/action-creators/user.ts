@@ -1,4 +1,4 @@
-import {type UserAction, UserActionTypes} from "../../types/todo.ts";
+import {type UserAction, UserActionTypes} from "../../types/user.ts";
 import type {Dispatch} from "redux";
 import axios from "axios";
 
